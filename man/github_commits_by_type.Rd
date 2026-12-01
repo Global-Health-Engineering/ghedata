@@ -5,7 +5,7 @@
 \alias{github_commits_by_type}
 \title{github_commits_by_type: Commits per month by repository type}
 \format{
-A tibble with 484 rows and 9 variables
+A tibble with 511 rows and 9 variables
 \describe{
 \item{organisation}{ Login of the GitHub organisation.}
 \item{visibility}{ Visibility of the repositories on the snapshot date. Levels: public, private.}

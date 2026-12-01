@@ -5,7 +5,7 @@
 \alias{github_commits_by_members}
 \title{github_commits_by_members: Commits by group members per month}
 \format{
-A tibble with 63 rows and 4 variables
+A tibble with 64 rows and 4 variables
 \describe{
 \item{month}{ First day of the month.}
 \item{commits}{ Commits by group members in the month, without commits in the training organisations.}

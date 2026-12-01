@@ -86,13 +86,13 @@ library(ghedata)
 | `people` | 205 | 5 | Engagements in the group: theses, semester projects and staff positions |
 | `outputs` | 169 | 4 | Theses and projects of students with their titles |
 | `computational` | 93 | 4 | Answers to a survey on computational competencies, as counts |
-| `github_organisations` | 12 | 9 | GitHub organisations of the group |
+| `github_organisations` | 13 | 9 | GitHub organisations of the group |
 | `github_repositories` | 212 | 10 | Public repositories |
-| `github_repository_types` | 133 | 5 | Number of repositories by type and year |
-| `github_commits` | 486 | 9 | Commits per organisation and month |
-| `github_commits_by_type` | 484 | 9 | Commits per repository type and month |
-| `github_commits_by_person` | 35 | 7 | Commits per group member over twelve months, by rank |
-| `github_commits_by_members` | 63 | 4 | Commits of all group members per month |
+| `github_repository_types` | 137 | 5 | Number of repositories by type and year |
+| `github_commits` | 504 | 9 | Commits per organisation and month |
+| `github_commits_by_type` | 511 | 9 | Commits per repository type and month |
+| `github_commits_by_person` | 34 | 7 | Commits per group member over twelve months, by rank |
+| `github_commits_by_members` | 64 | 4 | Commits of all group members per month |
 | `proposals` | 81 | 16 | Funding proposals with status, funder and budget |
 | `zenodo_records` | 66 | 11 | Records on Zenodo with views and downloads |
 
@@ -111,7 +111,7 @@ people |>
   gt::as_raw_html()
 ```
 
-<div id="pugdehnvnz" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<div id="zjcnickrvu" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
   &#10;  <table class="gt_table" data-quarto-disable-processing="false" data-quarto-bootstrap="false" style="-webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'; display: table; border-collapse: collapse; line-height: normal; margin-left: auto; margin-right: auto; color: #333333; font-size: 16px; font-weight: normal; font-style: normal; background-color: #FFFFFF; width: auto; border-top-style: solid; border-top-width: 2px; border-top-color: #A8A8A8; border-right-style: none; border-right-width: 2px; border-right-color: #D3D3D3; border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #A8A8A8; border-left-style: none; border-left-width: 2px; border-left-color: #D3D3D3;" bgcolor="#FFFFFF">
   <thead style="border-style: none;">
     <tr class="gt_col_headings" style="border-style: none; border-top-style: solid; border-top-width: 2px; border-top-color: #D3D3D3; border-bottom-style: solid; border-bottom-width: 2px; border-bottom-color: #D3D3D3; border-left-style: none; border-left-width: 1px; border-left-color: #D3D3D3; border-right-style: none; border-right-width: 1px; border-right-color: #D3D3D3;">
@@ -190,27 +190,27 @@ Seven tables describe the work of the group on GitHub. They hold counts
 only and no name, login or email address of the person who made a
 commit.
 
-- `github_organisations` has 12 rows, one per organisation, with the
+- `github_organisations` has 13 rows, one per organisation, with the
   number of public and private repositories.
 - `github_repositories` has 212 rows, one per public repository.
-- `github_repository_types` has 133 rows with the number of repositories
+- `github_repository_types` has 137 rows with the number of repositories
   per organisation, visibility, type and year of creation. It counts all
-  3,141 repositories, private ones and student work included, and names
+  3,165 repositories, private ones and student work included, and names
   none.
-- `github_commits` has 486 rows, one per organisation, visibility and
+- `github_commits` has 504 rows, one per organisation, visibility and
   month, with the number of commits on the default branches. Commits by
   people, by bots, automated pushes and merge commits each have their
   own column. Private repositories are counted and never named.
-- `github_commits_by_type` has 484 rows with the same commits per
+- `github_commits_by_type` has 511 rows with the same commits per
   organisation, visibility, repository type and month.
-- `github_commits_by_person` has 35 rows, one per group member, with the
+- `github_commits_by_person` has 34 rows, one per group member, with the
   number of commits over the last twelve full months. A person is a
   rank, never a name. In a small group a rank can still point to a
   person for someone who knows the group.
-- `github_commits_by_members` has 63 rows, one per month, with the
+- `github_commits_by_members` has 64 rows, one per month, with the
   number of commits by all group members together.
 
-The data was read from GitHub on 2026-11-11.
+The data was read from GitHub on 2026-12-01.
 
 The number of repositories by type, without the 2,796 repositories of
 learners in courses and workshops:
@@ -227,21 +227,21 @@ github_repository_types |>
 
 | repository_type           | private | public | total |
 |:--------------------------|--------:|-------:|------:|
-| data package              |      19 |     78 |    97 |
+| data package              |      22 |     76 |    98 |
 | teaching and training     |      25 |     60 |    85 |
-| research project          |      32 |     35 |    67 |
-| proposal or report        |      12 |      8 |    20 |
-| software                  |       3 |     12 |    15 |
-| hardware                  |       0 |     14 |    14 |
-| manuscript                |       5 |      6 |    11 |
+| research project          |      44 |     36 |    80 |
+| proposal or report        |      14 |      8 |    22 |
+| hardware                  |       4 |     14 |    18 |
+| software                  |       3 |     13 |    16 |
+| manuscript                |       7 |      5 |    12 |
+| website and communication |       2 |     10 |    12 |
 | student project           |       6 |      4 |    10 |
-| website and communication |       1 |      9 |    10 |
 | group management          |       4 |      3 |     7 |
 | organisation profile      |       0 |      7 |     7 |
 | template                  |       0 |      2 |     2 |
 
 The commits made by people, by repository type and year. The year 2026
-runs up to October.
+runs up to November.
 
 ``` r
 github_commits_by_type |>
@@ -255,18 +255,18 @@ github_commits_by_type |>
 
 | repository_type           | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | total |
 |:--------------------------|-----:|-----:|-----:|-----:|-----:|-----:|------:|
-| data package              |   42 |   57 |  582 |  453 |  407 |  836 |  2377 |
-| research project          |    0 |    5 |   56 |  295 |  420 |  793 |  1569 |
-| software                  |    0 |    0 |    1 |  162 |  530 |  283 |   976 |
-| website and communication |    0 |   16 |  250 |  323 |  130 |  170 |   889 |
-| teaching and training     |   38 |  176 |   79 |   22 |  137 |  415 |   867 |
-| hardware                  |    0 |    0 |   11 |  301 |  105 |  403 |   820 |
+| data package              |   42 |   57 |  582 |  453 |  407 | 1043 |  2584 |
+| research project          |    0 |    5 |   56 |  295 |  420 |  977 |  1753 |
+| software                  |    0 |    0 |    1 |  162 |  530 |  322 |  1015 |
+| website and communication |    0 |   16 |  250 |  323 |  130 |  207 |   926 |
+| teaching and training     |   38 |  176 |   79 |   22 |  137 |  439 |   891 |
+| hardware                  |    0 |    0 |   11 |  301 |  105 |  467 |   884 |
 | student project           |    0 |   86 |   72 |   23 |   51 |  170 |   402 |
-| manuscript                |    0 |   23 |  171 |   28 |    9 |   14 |   245 |
-| proposal or report        |    0 |    0 |   34 |   23 |   53 |   74 |   184 |
-| group management          |    0 |    3 |   56 |   10 |   22 |   15 |   106 |
+| manuscript                |    0 |   23 |  171 |   28 |    9 |   24 |   255 |
+| proposal or report        |    0 |    0 |   34 |   23 |   53 |   76 |   186 |
+| group management          |    0 |    3 |   56 |   10 |   22 |   18 |   109 |
 | learner repository        |    7 |    0 |   26 |    0 |    0 |   64 |    97 |
-| organisation profile      |    0 |    4 |    6 |    0 |   11 |   10 |    31 |
+| organisation profile      |    0 |    4 |    6 |    0 |   11 |   11 |    32 |
 | template                  |    0 |    0 |    0 |    9 |    5 |   16 |    30 |
 
 Commits by bots and automated pushes are counted apart. An automated
@@ -293,7 +293,7 @@ github_commits |>
 | 2023 |   1344 |    0 |         0 |    85 |
 | 2024 |   1649 |   31 |         0 |   137 |
 | 2025 |   1880 |  119 |         0 |   223 |
-| 2026 |   3263 |   51 |      1436 |   549 |
+| 2026 |   3834 |   57 |      1436 |   680 |
 
 `github_commit_change()` compares the commits of the last 12 complete
 months with the 12 months before.
@@ -305,7 +305,7 @@ github_commit_change() |>
 
 | organisation | visibility | current_start | current_end | previous_start | previous_end | commits_current | commits_previous | factor |
 |:---|:---|:---|:---|:---|:---|---:|---:|---:|
-| all | all | 2025-11-01 | 2026-10-01 | 2024-11-01 | 2025-10-01 | 3407 | 2079 | 1.6 |
+| all | all | 2025-12-01 | 2026-11-01 | 2024-12-01 | 2025-11-01 | 3904 | 2010 | 1.9 |
 
 ### Proposals table
 

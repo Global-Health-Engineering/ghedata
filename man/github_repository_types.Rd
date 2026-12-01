@@ -5,7 +5,7 @@
 \alias{github_repository_types}
 \title{github_repository_types: Number of GitHub repositories by type}
 \format{
-A tibble with 133 rows and 5 variables
+A tibble with 137 rows and 5 variables
 \describe{
 \item{organisation}{ Login of the GitHub organisation.}
 \item{visibility}{ Visibility of the repositories on the snapshot date. Levels: public, private.}

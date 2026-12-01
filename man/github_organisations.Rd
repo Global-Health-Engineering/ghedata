@@ -5,7 +5,7 @@
 \alias{github_organisations}
 \title{github_organisations: GitHub organisations of Global Health Engineering}
 \format{
-A tibble with 12 rows and 9 variables
+A tibble with 13 rows and 9 variables
 \describe{
 \item{organisation}{ Login of the GitHub organisation. An organisation account, not a person.}
 \item{purpose}{ What the organisation is used for. Levels: research, data publishing, development, events, training, teaching.}
