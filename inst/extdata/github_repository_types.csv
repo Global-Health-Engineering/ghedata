@@ -6,13 +6,14 @@ Global-Health-Engineering,private,data package,2026,3
 Global-Health-Engineering,private,group management,2026,3
 Global-Health-Engineering,private,manuscript,2023,2
 Global-Health-Engineering,private,manuscript,2025,1
-Global-Health-Engineering,private,manuscript,2026,2
+Global-Health-Engineering,private,manuscript,2026,4
 Global-Health-Engineering,private,proposal or report,2023,2
 Global-Health-Engineering,private,proposal or report,2025,2
+Global-Health-Engineering,private,proposal or report,2026,2
 Global-Health-Engineering,private,research project,2023,2
 Global-Health-Engineering,private,research project,2024,4
-Global-Health-Engineering,private,research project,2025,4
-Global-Health-Engineering,private,research project,2026,16
+Global-Health-Engineering,private,research project,2025,5
+Global-Health-Engineering,private,research project,2026,17
 Global-Health-Engineering,private,software,2025,1
 Global-Health-Engineering,private,software,2026,1
 Global-Health-Engineering,private,student project,2022,1
@@ -34,17 +35,16 @@ Global-Health-Engineering,public,manuscript,2022,2
 Global-Health-Engineering,public,manuscript,2023,1
 Global-Health-Engineering,public,manuscript,2024,1
 Global-Health-Engineering,public,manuscript,2025,1
-Global-Health-Engineering,public,manuscript,2026,1
 Global-Health-Engineering,public,organisation profile,2025,1
 Global-Health-Engineering,public,proposal or report,2023,2
 Global-Health-Engineering,public,proposal or report,2024,1
 Global-Health-Engineering,public,proposal or report,2025,1
 Global-Health-Engineering,public,research project,2022,1
 Global-Health-Engineering,public,research project,2024,7
-Global-Health-Engineering,public,research project,2025,14
-Global-Health-Engineering,public,research project,2026,8
+Global-Health-Engineering,public,research project,2025,13
+Global-Health-Engineering,public,research project,2026,10
 Global-Health-Engineering,public,software,2025,4
-Global-Health-Engineering,public,software,2026,1
+Global-Health-Engineering,public,software,2026,2
 Global-Health-Engineering,public,student project,2022,1
 Global-Health-Engineering,public,student project,2025,1
 Global-Health-Engineering,public,student project,2026,2
@@ -54,9 +54,10 @@ Global-Health-Engineering,public,template,2024,1
 Global-Health-Engineering,public,website and communication,2023,1
 Global-Health-Engineering,public,website and communication,2024,1
 Global-Health-Engineering,public,website and communication,2025,2
+Global-Health-Engineering,public,website and communication,2026,1
 openwashdata,private,data package,2024,4
 openwashdata,private,data package,2025,4
-openwashdata,private,data package,2026,4
+openwashdata,private,data package,2026,7
 openwashdata,private,research project,2025,3
 openwashdata,private,research project,2026,2
 openwashdata,private,software,2025,1
@@ -65,7 +66,7 @@ openwashdata,public,data package,2022,2
 openwashdata,public,data package,2023,16
 openwashdata,public,data package,2024,16
 openwashdata,public,data package,2025,22
-openwashdata,public,data package,2026,13
+openwashdata,public,data package,2026,11
 openwashdata,public,organisation profile,2022,1
 openwashdata,public,research project,2023,1
 openwashdata,public,research project,2024,1
@@ -99,6 +100,9 @@ openwashdata-conf,private,student project,2025,1
 openwashdata-conf,private,teaching and training,2025,10
 openwashdata-conf,public,organisation profile,2025,1
 openwashdata-conf,public,teaching and training,2025,9
+ecotrace-dmrv,private,hardware,2026,4
+ecotrace-dmrv,private,research project,2026,10
+ecotrace-dmrv,private,website and communication,2026,1
 ghe-learn,private,learner repository,2021,2
 ghe-learn,private,teaching and training,2021,4
 ghe-learn,private,teaching and training,2023,1

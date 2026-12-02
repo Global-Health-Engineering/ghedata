@@ -3,6 +3,7 @@ Global-Health-Engineering,research,TRUE,TRUE
 openwashdata,data publishing,TRUE,TRUE
 openwashdata-dev,development,TRUE,TRUE
 openwashdata-conf,events,TRUE,TRUE
+ecotrace-dmrv,research,TRUE,TRUE
 ghe-learn,training,TRUE,FALSE
 agentsforsci-ghe,training,TRUE,TRUE
 gitforsci-ghe,training,TRUE,TRUE
