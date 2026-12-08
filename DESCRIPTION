@@ -7,7 +7,7 @@ Authors@R: c(
     person("Colin", "Walder", role = "aut",
            comment = c(ORCID = "0009-0006-0969-1954")),
     person("Adriana", "Clavijo Daza", role = "aut",
-           comment = c(ORCID = "0000-0002-6352-9839")),
+           comment = c(ORCID = "0009-0002-0589-2274")),
     person("Elizabeth", "Tilley", role = c("aut", "fnd"),
            comment = c(ORCID = "0000-0002-2095-9724")),
     person("Global Health Engineering, ETH Zurich", role = "fnd")
